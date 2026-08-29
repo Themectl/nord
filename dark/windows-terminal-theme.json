@@ -1,0 +1,15 @@
+{
+  "name": "Nord",
+  "tab": {
+    "background": "#2E3440FF",
+    "showCloseButton": "always",
+    "unfocusedBackground": null
+  },
+  "tabRow": {
+    "background": "#3B4252FF",
+    "unfocusedBackground": "#272B35FF"
+  },
+  "window": {
+    "applicationTheme": "dark"
+  }
+}
