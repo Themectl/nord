@@ -18,6 +18,30 @@ rio = { url = "https://github.com/raphamorim/rio-terminal-themes/raw/refs/heads/
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Nord.json" }
 
 # no light Nord port for VS Code upstream, so vscode stays unset here
+
+[variants.dark.palette]
+background = "#2e3440"
+foreground = "#d8dee9"
+accent = "#88c0d0"
+cursor = "#eceff4"
+selection = "#eceff4"
+black = "#3b4252"
+red = "#bf616a"
+green = "#a3be8c"
+yellow = "#ebcb8b"
+blue = "#81a1c1"
+magenta = "#b48ead"
+cyan = "#88c0d0"
+white = "#e5e9f0"
+bright_black = "#596377"
+bright_red = "#bf616a"
+bright_green = "#a3be8c"
+bright_yellow = "#ebcb8b"
+bright_blue = "#81a1c1"
+bright_magenta = "#b48ead"
+bright_cyan = "#8fbcbb"
+bright_white = "#eceff4"
+
 [variants.light]
 appearance = "light"
 wallpaper_sources = ["general-light"]
@@ -26,3 +50,26 @@ helix = { theme = "nord_light" }
 zed = { theme = "Nord Light" }
 rio = { url = "https://github.com/raphamorim/rio-terminal-themes/raw/refs/heads/main/themes/nord-light.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Nord%20Light.json" }
+
+[variants.light.palette]
+background = "#e5e9f0"
+foreground = "#414858"
+accent = "#7bb3c3"
+cursor = "#7bb3c3"
+selection = "#d8dee9"
+black = "#3b4252"
+red = "#bf616a"
+green = "#96b17f"
+yellow = "#c5a565"
+blue = "#81a1c1"
+magenta = "#b48ead"
+cyan = "#7bb3c3"
+white = "#a5abb6"
+bright_black = "#4c566a"
+bright_red = "#bf616a"
+bright_green = "#96b17f"
+bright_yellow = "#c5a565"
+bright_blue = "#81a1c1"
+bright_magenta = "#b48ead"
+bright_cyan = "#82afae"
+bright_white = "#eceff4"
