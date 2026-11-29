@@ -6,6 +6,9 @@ appearance = "dark"
 [defaults.zed]
 source = "https://raw.githubusercontent.com/mikasius/zed-nord-theme/v0.1.7/themes/nord.json"
 
+[defaults.yazi]
+source = "yazi-flavor.toml"
+
 [defaults.vscode]
 extensions = ["arcticicestudio.nord-visual-studio-code"]
 
