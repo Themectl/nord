@@ -17,7 +17,8 @@ themectl install https://github.com/themectl/nord
 
 | integration | source |
 | --- | --- |
-| ghostty, helix, zed, vscode | theme name only |
+| ghostty, helix, vscode | theme name only |
+| zed | [mikasius/zed-nord-theme](https://github.com/mikasius/zed-nord-theme) |
 | rio | [rio-terminal-themes](https://github.com/raphamorim/rio-terminal-themes) |
 | eza, yazi | bundled |
 | windows-terminal | scheme from [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes), tab and title bar colors bundled |
