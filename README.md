@@ -3,7 +3,7 @@
 A [themectl](https://github.com/Nico-Mayer/themectl) theme family.
 
 ```bash
-themectl install https://github.com/Themectl-Themes/nord
+themectl install https://github.com/themectl/nord
 ```
 
 ## Variants
