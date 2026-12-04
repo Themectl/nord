@@ -1,15 +1,14 @@
 #:schema https://raw.githubusercontent.com/Nico-Mayer/themectl/main/schemas/theme.schema.json
 
-[defaults]
 appearance = "dark"
 
-[defaults.zed]
+[zed]
 source = "https://raw.githubusercontent.com/mikasius/zed-nord-theme/v0.1.7/themes/nord.json"
 
-[defaults.yazi]
+[yazi]
 source = "yazi-flavor.toml"
 
-[defaults.vscode]
+[vscode]
 extensions = ["arcticicestudio.nord-visual-studio-code"]
 
 [variants.dark]
@@ -47,7 +46,6 @@ bright_white = "#eceff4"
 
 [variants.light]
 appearance = "light"
-wallpaper_sources = ["general-light"]
 ghostty = { theme = "Nord Light" }
 helix = { theme = "nord_light" }
 zed = { theme = "Nord Light" }
