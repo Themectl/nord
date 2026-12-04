@@ -27,6 +27,5 @@ themectl install https://github.com/themectl/nord
 - `light/wallpaper/lone-tree.jpg`: photo by Christina Gottardi on
   [Unsplash](https://unsplash.com), via the
   [Snow](https://github.com/bjarneo/omarchy-snow-theme) Omarchy theme.
-- `light/wallpaper/slate-quasicrystal.png`: from the
-  [Slate Light](https://github.com/demian0311/omarchy-slate-light-theme)
-  Omarchy theme by demian0311, CC BY 4.0.
+- `wallhaven-*`: from [wallhaven](https://wallhaven.cc); the file name holds the ID, see
+  `https://wallhaven.cc/w/<id>`.
