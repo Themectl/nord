@@ -1,6 +1,6 @@
 # Nord
 
-A [themectl](https://github.com/Nico-Mayer/themectl) theme family.
+A [themectl](https://github.com/Nico-Mayer/themectl) theme.
 
 ```bash
 themectl install https://github.com/themectl/nord
@@ -17,14 +17,7 @@ themectl install https://github.com/themectl/nord
 
 | integration | source |
 | --- | --- |
-| ghostty, helix, vscode | theme name only |
+| ghostty, helix | theme name only |
 | zed | [mikasius/zed-nord-theme](https://github.com/mikasius/zed-nord-theme) |
-| rio | [rio-terminal-themes](https://github.com/raphamorim/rio-terminal-themes) |
-| eza, yazi | bundled |
+| yazi | bundled |
 | windows-terminal | scheme from [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) |
-
-`nord:light` has no VS Code theme: upstream `arcticicestudio.nord-visual-studio-code`
-ships a dark theme only, so themectl leaves VS Code alone for that variant.
-
-`delta.gitconfig` is not a themectl integration. It ships here so a git config
-can include `~/.config/themectl/current/delta.gitconfig`.

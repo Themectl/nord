@@ -8,18 +8,11 @@ source = "https://raw.githubusercontent.com/mikasius/zed-nord-theme/v0.1.7/theme
 [yazi]
 source = "yazi-flavor.toml"
 
-[vscode]
-extensions = ["arcticicestudio.nord-visual-studio-code"]
-
 [variants.dark]
 ghostty = { theme = "nord" }
 helix = { theme = "nord" }
 zed = { theme = "Nord Dark" }
-vscode = { theme = "Nord" }
-rio = { url = "https://github.com/raphamorim/rio-terminal-themes/raw/refs/heads/main/themes/nord.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Nord.json" }
-
-# no light Nord port for VS Code upstream, so vscode stays unset here
 
 [variants.dark.palette]
 background = "#2e3440"
@@ -49,7 +42,6 @@ appearance = "light"
 ghostty = { theme = "Nord Light" }
 helix = { theme = "nord_light" }
 zed = { theme = "Nord Light" }
-rio = { url = "https://github.com/raphamorim/rio-terminal-themes/raw/refs/heads/main/themes/nord-light.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Nord%20Light.json" }
 
 [variants.light.palette]
